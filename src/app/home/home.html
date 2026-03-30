@@ -1,0 +1,33 @@
+<div class="min-h-screen bg-gray-50 flex flex-col">
+  <header class="bg-blue-600 text-white p-4 flex justify-between items-center shadow-md">
+    <h1 class="text-xl font-bold">skySchool Dashboard</h1>
+    <nav class="flex gap-4 items-center">
+      <a routerLink="/students" class="hover:underline">Alunos</a>
+      <button (click)="logout()" class="px-4 py-2 bg-red-500 rounded hover:bg-red-600 transition-colors">Sair</button>
+    </nav>
+  </header>
+
+  <main class="flex-1 p-8">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-gray-800 mb-6">Bem-vindo ao skySchool</h2>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow cursor-pointer" routerLink="/students">
+          <div class="text-blue-600 mb-4">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Gerenciar Alunos</h3>
+          <p class="text-gray-600">Visualize, cadastre e edite as informações dos alunos matriculados.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100 hover:shadow-md transition-shadow cursor-pointer" routerLink="/courses">
+          <div class="text-green-600 mb-4">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+          </div>
+          <h3 class="text-xl font-semibold mb-2">Gerenciar Cursos</h3>
+          <p class="text-gray-600">Acesse a grade curricular e informações dos cursos oferecidos (Em breve).</p>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

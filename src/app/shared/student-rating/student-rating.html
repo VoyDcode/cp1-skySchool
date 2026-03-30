@@ -1,0 +1,18 @@
+<div class="mt-4 p-4 border border-blue-100 bg-blue-50 rounded-lg">
+  <p class="font-semibold text-blue-800 mb-2">{{ title() }}</p>
+  <div class="flex gap-2">
+    @for (star of [1, 2, 3, 4, 5]; track star) {
+      <button 
+        type="button"
+        (click)="rate(star)"
+        class="w-8 h-8 rounded-full border border-blue-300 transition-colors"
+        [class.bg-blue-500]="star <= score()"
+        [class.text-white]="star <= score()"
+        [class.bg-white]="star > score()"
+        [class.text-blue-300]="star > score()">
+        ★
+      </button>
+    }
+  </div>
+  <p class="text-sm mt-2 text-blue-600">Nota atual: {{ score() }} / 5</p>
+</div>
